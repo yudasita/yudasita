@@ -4,6 +4,7 @@
 
 [YouTube](https://www.youtube.com/@yuda_happy_) / [X](https://x.com/yuda_happy_)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yudasita&show_icons=true&theme=tokyonight&hide_border=true)
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yudasita&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yudasita&layout=compact&theme=tokyonight&hide_border=true)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yudasita&theme=tokyonight)
+![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yudasita&theme=tokyonight)
