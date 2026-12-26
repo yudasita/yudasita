@@ -4,5 +4,7 @@
 
 ![Skills](https://skillicons.dev/icons?i=cpp,cs,unity,js,ts,python,arduino,vscode,git,github&theme=dark)
 
+![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yudasita&theme=tokyonight)
+
 ![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yudasita&theme=tokyonight)
 ![Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yudasita&theme=tokyonight)
