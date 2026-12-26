@@ -2,7 +2,7 @@
 
 大学生。音楽とか、絵とか動画とか好き。
 
-![Skills](https://skillicons.dev/icons?i=cpp,cs,unity,js,ts,python,arduino,vscode,git,github&theme=dark)
+![Skills](https://skillicons.dev/icons?i=cpp,c,cs,java,unity,html,css,js,ts,react,nextjs,nodejs,mysql,python,arduino,vscode,git,github&theme=dark)
 
 ![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yudasita&theme=tokyonight)
 
