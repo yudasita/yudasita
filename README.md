@@ -2,7 +2,7 @@
 
 大学生。音楽とか、絵とか動画とか好き。
 
-学習中 / 触ったことあるもの
+勉強中↓
 
 ![Skills](https://skillicons.dev/icons?i=cpp,c,cs,java,unity,html,css,js,ts,react,nextjs,nodejs,mysql,python,arduino,vscode,vercel,git,github&theme=dark)
 
